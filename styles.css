@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    flex-flow: column wrap;
+    font-family: 'Roboto';
+    color: white;
+}
+
+.header, .title {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 128px;
+    background-color: #1F2937;
+}
+
+.title {
+    padding: 128px;;
+}
+
+ul {
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.header-links {
+    display: flex;
+    gap: 20px;
+}
+
+.awesome-title {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.img-placeholder {
+    display: flex;
+    background-color: rgb(110, 115, 100);
+    width: 600px;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+}
